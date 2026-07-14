@@ -1,0 +1,7 @@
+sentence-transformers
+google-genai
+numpy
+pandas
+scikit-learn
+torch
+transformers
